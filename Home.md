@@ -13,9 +13,9 @@ The project will develop a system that simplifies the process of turning oil and
 ###SUPPORT
 The engine room will support IPPR to develop processes for data collection, entry, and tagging. The engine room will facilitate connections between IPPR and design, development, and extractives industry experts who can work with the organization to build a repository of data and trends in the licensing process.
 
-#Some links of interest;
+#Some links of interest
 * [Namibia's IPPR official website](http://www.ippr.org.na/).
 * Namibia's IPPR [Facebook page](https://www.facebook.com/ipprnamibia/).
 * [Petroleum Licensing](https://en.wikipedia.org/wiki/Petroleum_licensing).
 * [CartoDB's account](map.cartodb.com).
-*
+
