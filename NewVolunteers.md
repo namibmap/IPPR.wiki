@@ -7,14 +7,14 @@
 
 ### Current Volunteers and roles:
 
-Ruta - 
-Elena - 
-Karen - 
-Funmi - 
-Francesca - 
-Marta -
-Riy - 
-Nivedita - 
-Raquel - 
+* Ruta - Back-end/Front-end lead
+* Raquel - Data visualization, database management and tech lead.
+* Elena - Project coordinator
+* Karen - Front-end
+* Funmi - Front-end/Back-end
+* Francesca - Learning where to contribute. 
+* Marta - 
+* Riy - Will start mid November.
+* Nivedita - Back-end developer. On holidays until November.
 
 
