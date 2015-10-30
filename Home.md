@@ -5,12 +5,12 @@ We are a group of woman volunteers from [Women Hack For Non Profits](http://www.
 
 Extract from Matchbox's website about the project:
 
-###ABOUT
+### ABOUT
 The Institute for Public Policy Research (IPPR) is an organisation with a mission to deliver independent, analytical, and critical research into social, political and economic issues that affect development in Namibia.
-###THE PROJECT
+### THE PROJECT
 The goal of the IPPR project is to map trends in allocation of Petroleum Exploration Licences (PELS) in Namibia. By structuring and mapping data, details, trends and connections in this sector, IPPR will work to open up a system that is currently opaque and vulnerable to corruption.
 The project will develop a system that simplifies the process of turning oil and gas exploration data into usable formats and visualizations. The data gathered will aid further research which will help the public better understand the trends and signs of corruption in the sector.
-###SUPPORT
+### SUPPORT
 The engine room will support IPPR to develop processes for data collection, entry, and tagging. The engine room will facilitate connections between IPPR and design, development, and extractives industry experts who can work with the organization to build a repository of data and trends in the licensing process.
 
 #Some links of interest
