@@ -4,6 +4,7 @@
 * The mockups are in the mockup folder in this repo. 
 * The is a Google Drive with the presentations, some old outdated spreadsheets sent by Lesedi, a user requirements doc that is also deprecated, and other stuff. 
 * There is a slack channel in the WHFNP Slack team. Ask for an invite at help@womenhackfornonprofits.com and then look for #matchbox-ippr.
+* Out project owner is Lesedi Bewlay (@lbewlay), based in Botswana.
 
 ### Current Volunteers and roles:
 
