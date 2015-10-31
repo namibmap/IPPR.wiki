@@ -6,9 +6,7 @@
 * There is a slack channel in the WHFNP Slack team. Ask for an invite at help@womenhackfornonprofits.com and then look for #matchbox-ippr.
 * Out project owner is Lesedi Bewlay (@lbewlay), based in Botswana.
 
-### Current Volunteers and roles:
-
-#Current Volunteers and roles:
+###Current Volunteers and roles:
 
 * Ruta - Back-end/Front-end lead
 * Elena - Project coordinator
