@@ -3,7 +3,7 @@
 
 
 
-* CartoDB call with Lesedi - week of 23h Nov. See [agenda](https://github.com/namibmap/IPPR/issues/10) and [notes](https://github.com/namibmap/IPPR/wiki/ProjectCallCartoDB20151125).
+* CartoDB call with Lesedi - week of 23th Nov. See [doodle poll](http://doodle.com/poll/qpc9wmyviqbprdue), [agenda](https://github.com/namibmap/IPPR/issues/10) and [notes](https://github.com/namibmap/IPPR/wiki/ProjectCallCartoDB20151125).
  
 * Team face2face meetup - 17 November 2015. See [agenda](https://github.com/namibmap/IPPR/issues/44) and [notes](https://github.com/namibmap/IPPR/wiki/ProjectMeetings20151117).
 
