@@ -18,3 +18,5 @@
 * __Raquel__ to ask Lesedi for anonymised and more complete dataset. At the moment none of the companies listed in the new database matches any of the existent PELs, so we had to make up some data to showcase this. Why is these dataset incomplete? Is it being manually done?
 * __Raquel__ to populate response.json in a way only one query (or the least number possible of queries) is done to workaround NodeJS' CartoDB library bug.
 * Create agenda for face2face meetings to make sure things get discussed. Please fill in wiki's templates for meetings. __Needs volunteer__ that keeps track of this stuff.
+* Ruta reports the live website is not working. __Needs volunteer__ to look after this.
+* We need a domain for the website. __Needs volunteer__ to ask Lesedi about this.
