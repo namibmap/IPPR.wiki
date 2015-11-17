@@ -6,6 +6,9 @@
 
 As a researcher I want to :
 * Trace the interest of PEP's
+  * We would like to trace the interests of politically exposed persons
+
+
 * See Transcations over time
 
 ##Acceptance criteria. 
