@@ -1,4 +1,5 @@
 * [[Home]]
 * [[UserStories]]
+* [[DataModel]]
 * [[ProjectMeetings]]
 * [[NewVolunteers]]
