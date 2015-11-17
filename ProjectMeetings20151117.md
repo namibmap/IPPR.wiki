@@ -1,7 +1,7 @@
 ###Attendees:
 
-*Ruta
-*Raquel
+* Ruta
+* Raquel
 
 ###Agenda:
 
