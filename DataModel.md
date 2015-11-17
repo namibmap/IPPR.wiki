@@ -62,27 +62,26 @@ holder, operator, or minority interest. This would include details on
 company headquarters, principals, shareholders/directors, links to
 further information
 
-SELECT * FROM license_holdings 
-LEFT JOIN licenses ON (license_holdings.license_holding_license_id = licenses.license_id) 
-LEFT JOIN companies ON (license_holdings.license_holding_company_id = companies.company_id) 
-	WHERE license_holdings.license_holding_end_date IS NULL;
+_SELECT * FROM license_holdings _
+_LEFT JOIN licenses ON (license_holdings.license_holding_license_id = licenses.license_id) _
+_LEFT JOIN companies ON (license_holdings.license_holding_company_id = companies.company_id) _
+	_WHERE license_holdings.license_holding_end_date IS NULL;_
 
-SELECT * FROM operators
-	LEFT JOIN licenses ON (operators.operator_license_id = licenses.license_id)
-	LEFT JOIN companies ON (operators.operator_company_id = companies.company_id)
-	WHERE operators.operator_end_date IS NULL;
+_SELECT * FROM operators_
+	_LEFT JOIN licenses ON (operators.operator_license_id = licenses.license_id)_
+	_LEFT JOIN companies ON (operators.operator_company_id = companies.company_id)_
+	_WHERE operators.operator_end_date IS NULL;_
 
-SELECT * FROM roles 
-	LEFT JOIN people ON (people.person_id = roles.role_person_id) 
-	LEFT JOIN companies ON (roles.role_company_id = companies.company_id);
+_SELECT * FROM roles _
+	_LEFT JOIN people ON (people.person_id = roles.role_person_id) _
+	_LEFT JOIN companies ON (roles.role_company_id = companies.company_id);_
 
 
-Some means of making cross links i.e. when a name is linked to two or
-more companies or has been linked to other companies in the past
+Some means of making cross links i.e. when a name is linked to two or more companies or has been linked to other companies in the past
 
-SELECT l.*, people.* FROM roles l
-INNER JOIN roles r ON (l.role_company_id != r.role_company_id AND l.role_person_id = r.role_person_id)
-	LEFT JOIN people ON (l.role_person_id = people.person_id)
+_SELECT l.*, people.* FROM roles l_
+_INNER JOIN roles r ON (l.role_company_id != r.role_company_id AND l.role_person_id = r.role_person_id)_
+	_LEFT JOIN people ON (l.role_person_id = people.person_id)_
 
 
 Information on historic changes of ownership among these companies
@@ -91,37 +90,32 @@ Information on historic changes of ownership among these companies
 starting points i.e.. PEL, licence block, company, individual, Namibian
 or foreign etc
 
-SELECT * FROM company_holdings;
-
+_SELECT * FROM company_holdings;_
 
 Number of licenses in which NAMCOR has a share
 
-SELECT * FROM licenses 
-INNER JOIN license_holdings ON (license_holdings.license_holding_license_id = licenses.license_id) 
-WHERE license_holdings.license_holding_company_id = 42;
-
-
+_SELECT * FROM licenses _
+_INNER JOIN license_holdings ON (license_holdings.license_holding_license_id = licenses.license_id) _
+_WHERE license_holdings.license_holding_company_id = 42;_
 
 Most transparent PELs (i.e where public info is available).
 
-SELECT * FROM companies 
-LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) 
-LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)
-ORDER BY companies.company_untraceable ASC, tax_havens.tax_haven_secrecy_score ASC
-
+_SELECT * FROM companies _
+_LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) _
+_LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)_
+_ORDER BY companies.company_untraceable ASC, tax_havens.tax_haven_secrecy_score ASC_
 
 Most secretive (Namibian companies that can't be traced at the
 Registrar of Companies here and those international ones based in
 offshore tax havens like the Bermudas, Virgin Islands etc)
 
-SELECT * FROM companies 
-LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) 
-LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)
-ORDER BY companies.company_untraceable DESC, tax_havens.tax_haven_secrecy_score DESC
-
+_SELECT * FROM companies _
+_LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) _
+_LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)_
+_ORDER BY companies.company_untraceable DESC, tax_havens.tax_haven_secrecy_score DESC_
 
 Timeline of a activity in terms of granting of licences and transfers
 of ownership
 
-SELECT * FROM transfers;
+_SELECT * FROM transfers;_
 
