@@ -1,5 +1,8 @@
 # Data Model notes
 
+[Data Model Spreadsheet](https://docs.google.com/spreadsheets/d/1BaWYI17NpzQIsXeZSf3GFm1bhq-BDG8XM7Uht7aRMV0/edit?usp=sharing)
+
+
 Below are some notes on the current data model and some sample queries to answer questions that have been predicted. Bold refers to object types represented by tables in the data model, or the tables themselves.
 
 A schema diagram is not included here as the naming conventions should hopefully be sufficient to identify foreign keys at this stage.
