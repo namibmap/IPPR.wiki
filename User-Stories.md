@@ -5,11 +5,10 @@
 ##Narrative
 
 As a researcher I want to :
-* Trace the interest of PEP's
-  * We would like to trace the interests of politically exposed persons
-
-
-* See Transcations over time
+* Trace the interest of PEPs
+ * The idea is to be trace the interests of politically exposed persons (PEPs). This will probably include members of the ruling party, their relatives and friends.
+* See Transactions over time
+ * Licenses are bought and sold over a period of time. A researcher would like to identity any interesting or suspicious trends in how these PELs (Petroleum exploration licenses are being bough and sold over time and the changes in the proportions of ownership)
 
 ##Acceptance criteria. 
 Or how we're going to do it. Or links to relevant issues (create a new one if needed).
@@ -21,7 +20,8 @@ Or how we're going to do it. Or links to relevant issues (create a new one if ne
 ##Narrative
 
 As an Investigative Journalist I want to :
-* Trace the interested of PEP's
+* Trace the interest of PEPs
+ * The idea is to be trace the interests of politically exposed persons (PEPs). This will probably include members of the ruling party, their relatives and friends.
 
 
 ##Acceptance criteria. 
@@ -35,6 +35,7 @@ Or how we're going to do it. Or links to relevant issues (create a new one if ne
 
 As an Data entry specialist I want to :
 * Enter data into the data model
+ * A data entry person should be able to use the data model and populate it according to the criteria defined in the data dictionary. This data will be used by the platform to identify trends and highlight anything that would may require further investigation. 
 
 
 ##Acceptance criteria. 
