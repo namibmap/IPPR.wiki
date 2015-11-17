@@ -1,5 +1,5 @@
 ###Attendees:
-
+* Funmi
 * Ruta
 * Raquel
 
@@ -20,6 +20,8 @@
 
 ###Summary:
 
+* Went through Raquel's latest work on creating a GeoJSON with all the data linked together.
+* Ruta worked on querying CartoDB to get the data from the front end and pass a GeoJSON object to the front end to then elaborate the list of companies and PELs at the same time we enable plotting the polygons in the web's map. 
   
 
 ###Actions:
