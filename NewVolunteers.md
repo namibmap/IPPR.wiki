@@ -5,7 +5,7 @@
 * The is a Google Drive with the presentations, some old outdated spreadsheets sent by Lesedi, a user requirements doc that is also deprecated, and other stuff. 
 * There is a slack channel in the WHFNP Slack team. Ask for an invite at help@womenhackfornonprofits.com and then look for #matchbox-ippr.
 * Out project owner is Lesedi Bewlay (@lbewlay), based in Botswana.
-* The live website is [here](http://45.55.35.212/ippr/license_holders.html).
+* The live (staging) website is [here](http://45.55.35.212/ippr/license_holders.html).
 
 ###Current Volunteers and roles:
 
