@@ -1,8 +1,8 @@
 Welcome to the Namibia's IPPR wiki!
 
-We are a group of woman volunteers from [Women Hack For Non Profits](http://www.womenhackfornonprofits.com/) working with [Matchbox](http://matchbox.io/), a non-profit organisation, on this project to help raise awareness on the allocation of Petroleum Extraction Licenses in Namibia, thus helping identify trends and exposing a sector that is vulnerable to corruption.
+We are a group of woman volunteers from [Women Hack For Non Profits](http://www.womenhackfornonprofits.com/) working with The engine room on the [Matchbox Project](http://matchbox.io/), on this project to help raise awareness on the allocation of Petroleum Extraction Licenses in Namibia, thus helping identify trends and exposing a sector that is opaque and vulnerable to corruption.
 
-Our project owner is Lesedi, who works for TheMatchbox and is based in Botswana.
+Our project owner is Lesedi, who works for  is currently based in Botswana working on the Matchbox project.
 
 
 Extract from Matchbox's website about the project:
