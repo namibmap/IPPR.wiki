@@ -15,9 +15,9 @@ We are working on different branches:
 * `feature/describingNameOfWhatYoureDoing` is the names of the branches we should be working on individually.
 
 1. Create a new branch out of the development branch (so you first do `git checkout development`, then do `git checkout -b <new branch>`.
-​2. We are making the work in feature branches, meaining we name them `feature/whatevertheaimofthisbranchis`.
-​3. when finished, ask for a pull request and label it with needs_volunteer or assign to someone directly.
-4. The person assigned looks through the code, makes comments, the author changes things if needed, and when ready, merges with develop and deletes the feature branch.
+1. We are making the work in feature branches, meaining we name them `feature/whatevertheaimofthisbranchis`.
+1. when finished, ask for a pull request and label it with needs_volunteer or assign to someone directly.
+1. The person assigned looks through the code, makes comments, the author changes things if needed, and when ready, merges with develop and deletes the feature branch.
 
 We meet face to face every week, so if there is a possibility of conflict between two branches, the best would be to solve the conflicts on the weekly meeting, or otherwise via Slack/Skype with the author the conflicting changes.
 
