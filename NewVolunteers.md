@@ -7,6 +7,20 @@
 * Out project owner is Lesedi Bewlay (@lbewlay), based in Botswana.
 * The live (staging) website is [here](http://45.55.35.212/ippr/license_holders.html).
 
+###How to add code to the repo:
+ 
+We are working on different branches:
+* `master` contains the code that is delivered. We should only merge back to master when there is a new release of we have finalised a milestone. This is the code that would go in the server.
+* `development` is the parent branch of all the work we do. The rest of the branches branch out from this one and once finished are merged back to it. 
+* `feature/describingNameOfWhatYoureDoing` is the names of the branches we should be working on individually.
+
+1. Create a new branch out of the development branch (so you first do `git checkout development`, then do `git checkout -b <new branch>`.
+​2. We are making the work in feature branches, meaining we name them `feature/whatevertheaimofthisbranchis`.
+​3. when finished, ask for a pull request and label it with needs_volunteer or assign to someone directly.
+4. The person assigned looks through the code, makes comments, the author changes things if needed, and when ready, merges with develop and deletes the feature branch.
+
+We meet face to face every week, so if there is a possibility of conflict between two branches, the best would be to solve the conflicts on the weekly meeting, or otherwise via Slack/Skype with the author the conflicting changes.
+
 ###Current Volunteers and roles:
 
 * Ruta - Back-end/Front-end lead
@@ -19,4 +33,3 @@
 * Marta - 
 * Riy - Will start mid November.
 * Nivedita - Back-end developer. On holidays until November.
-
