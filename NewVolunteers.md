@@ -31,27 +31,3 @@ You can have a look at a __graph of the current branches__ here: https://github.
 
 Also installing something like __[SourceTree](https://www.sourcetreeapp.com)__ or similar could help if you prefer using a GUI instead of commands.
 
-###Current Volunteers and roles:
-
-The number of volunteers changes often since people come and go. We try to __get more volunteers__ in the general WHFNP meetups, and people are more or less present in the project depending on their work schedule, holidays, etc. We don't really need a weekly commitment as long as you share what you are doing and when you plan to be away. 
-
-Some of us support the idea of __self-organising teams__ and therefore don't have/want a project manager. Raquel started the project being the tech lead because of her expertise on Open Source projects and because the data work she does impacts all parts of the architecture of the project. Now the project is all set up and different volunteers are taking charge of different areas, so the tech leadership is shared amongst several people: Ruta, Funmi, Nivedita and Raquel, as of Nov 2015.
-
-This is the list of active volunteers as of Nov 2015:
-
-* Raquel - Data analysis, visualisation and stuff.
-* Ruta - Back-end/Front-end dev
-* Nivedita - Just came back from holidays, getting up to speed with things.
-* Karen - Front-end dev
-* Funmi - Front-end/Back-end dev
-* Francesca - Data, wants to learn Python.
-
-These are inactive volunteers that might join again later on:
-
-* Elena - Product management - temporarily away.
-* Riy - Waiting to hear from her.
-
-Roles we'd like to fulfil:
-
-* UX - the web could benefit from some prettifying.
-* NodeJS expert - Ruta would like to have someone checking our NodeJS code and improve the back end work.
