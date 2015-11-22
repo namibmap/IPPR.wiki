@@ -1,4 +1,3 @@
-###Current Volunteers and roles:
 
 The number of volunteers changes often since people come and go. We try to __get more volunteers__ in the general WHFNP meetups, and people are more or less present in the project depending on their work schedule, holidays, etc. __We don't really need a weekly commitment__ as long as you share what you are doing and when you plan to be away. We meet face to face every week, depending on availability, so it's good if you can make it to those meetings regularly. 
 
