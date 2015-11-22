@@ -1,19 +1,14 @@
-Welcome to the Namibia's IPPR wiki!
+We are a group of woman volunteers from [Women Hack For Non Profits](http://www.womenhackfornonprofits.com/) working with [The Engine Room](https://www.theengineroom.org/) on __the [Matchbox Project](http://matchbox.io/)__. The particular we work on aims to help raise awareness on the __allocation of Petroleum Extraction Licenses in Namibia__, thus helping identify trends and exposing a sector that is opaque and vulnerable to corruption.
 
-We are a group of woman volunteers from [Women Hack For Non Profits](http://www.womenhackfornonprofits.com/) working with [the engine room](https://www.theengineroom.org/) on the [Matchbox Project](http://matchbox.io/), on this project to help raise awareness on the allocation of Petroleum Extraction Licenses in Namibia, thus helping identify trends and exposing a sector that is opaque and vulnerable to corruption.
-
-Our project owner is Lesedi, who works for  is currently based in Botswana working on the Matchbox project.
-
+Our project owner is Lesedi Bewlay (https://github.com/lbewlay), who is currently based in Botswana working on The Matchbox project.
 
 Extract from Matchbox's website about the project:
 
 ### ABOUT
-The Institute for Public Policy Research (IPPR) is an organisation with a mission to deliver independent, analytical, and critical research into social, political and economic issues that affect development in Namibia.
+The __Namibia's Institute for Public Policy Research (IPPR)__ is an organisation with a mission to deliver independent, analytical, and critical research into social, political and economic issues that affect development in Namibia.
 ### THE PROJECT
-The goal of the IPPR project is to map trends in allocation of Petroleum Exploration Licences (PELS) in Namibia. By structuring and mapping data, details, trends and connections in this sector, IPPR will work to open up a system that is currently opaque and vulnerable to corruption.
-The project will develop a system that simplifies the process of turning oil and gas exploration data into usable formats and visualizations on the web. The data gathered will aid further research which will help the public better understand the trends and signs of corruption in the sector.
-### SUPPORT
-The engine room will support IPPR to develop processes for data collection, entry, and tagging. The engine room will facilitate connections between IPPR and design, development, and extractives industry experts who can work with the organization to build a repository of data and trends in the licensing process.
+__The goal of the IPPR project is to map trends in allocation of Petroleum Exploration Licences (PELS) in Namibia__. By structuring and mapping data, details, trends and connections in this sector, IPPR will work to open up a system that is currently opaque and vulnerable to corruption.
+The project will develop a system that simplifies the process of turning oil and gas exploration data into usable formats and visualizations on the web. The data gathered will aid further research which will help the public better understand the trends and signs of corruption in the sector. We want to expose these information on a __publicly available website__.
 
 #Some links of interest
 * Information for new volunteers including who are the current volunteers and how we do work [here](https://github.com/namibmap/IPPR/wiki/NewVolunteers).
