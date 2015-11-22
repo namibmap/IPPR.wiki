@@ -24,4 +24,4 @@ We meet face to face every week, so if there is a possibility of __conflict__ be
 
 You can have a look at a __graph of the current branches__ here: https://github.com/namibmap/IPPR/network
 
-Also installing something like __[SourceTree](https://www.sourcetreeapp.com)__ or similar could help if you prefer using a GUI instead of commands.
+Also installing something like __[SourceTree](https://www.sourcetreeapp.com)__, __[GitUp](http://gitup.co)__, or similar could help if you prefer using a GUI instead of commands.
