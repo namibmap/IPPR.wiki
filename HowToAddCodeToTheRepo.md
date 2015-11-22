@@ -12,7 +12,7 @@ These are the __steps to follow__ to add code to the repo:
  2. If you identify an issue that is __not recorded yet__ but __you can't or don't want to work on it__ for whatever reason, create an issue with the `needs_volunteer` label for others to do. You can optionally add more labels that apply and assign it to a milestone you consider.
 2. Create a __new branch out of the `develop` branch__ (so you first do `git checkout develop`, then do `git checkout -b <name of new branch>`.
  1. We are completing our work in __feature branches__, meaning we name them `feature/whateverTheAimOfThisBranchIs`.
-3. When finished, commit your changes to the Github. If you're not familiar with the steps involved, generally, they would go something like:
+3. When finished, send your changes to the repository on Github. If you're not familiar with the steps involved, generally, they would go something like:
  1. Run `git add nameOfFile` in your command line terminal to stage your file for a commit. You can track everything that is staged via `git status` 
  2. Commit your change to your local repo by running `git commit -m [A commit goes here]`. It is a good practice to include the Github issue number in your commit message as this ensures your commit is linked to the related issue in Github. So an example commit message would be `git commit -m [Added a particular feature. #1]` or so.
  3. Push your changes to Github by running `git push origin feature/whateverTheAimOfThisBranchIs`
