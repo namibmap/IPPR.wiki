@@ -1,6 +1,6 @@
 We are a group of woman volunteers from [Women Hack For Non Profits](http://www.womenhackfornonprofits.com/) working with [The Engine Room](https://www.theengineroom.org/) on __the [Matchbox Project](http://matchbox.io/)__. The particular we work on aims to help raise awareness on the __allocation of Petroleum Extraction Licenses in Namibia__, thus helping identify trends and exposing a sector that is opaque and vulnerable to corruption.
 
-Our project owner is Lesedi Bewlay (https://github.com/lbewlay), who is currently based in Botswana working on The Matchbox project.
+Our project owner is __Lesedi Bewlay ([@lbewlay](https://github.com/lbewlay))__, who is currently based in Botswana working on The Matchbox Project.
 
 Extract from Matchbox's website about the project:
 
