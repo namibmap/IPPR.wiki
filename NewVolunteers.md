@@ -7,6 +7,7 @@
 * There is a __Slack__ channel in the WHFNP Slack team. Ask for an invite at help@womenhackfornonprofits.com and then look for the #matchbox-ippr channel. Notifications sent by GitHub are in #matchbox-ippr-notific
 * Our project owner is __Lesedi Bewlay__ (@lbewlay), based in Botswana. We normally talk once a month via Skype.
 * The __live__ (staging) __website__ is [here](http://45.55.35.212/ippr/license_holders.html).
+* Check [here](https://github.com/namibmap/IPPR/wiki/CurrentVolunteers) the list of __current volunteers and general info on how we work__.
 
 ###How to add code to the repo:
  
@@ -30,4 +31,3 @@ We meet face to face every week, so if there is a possibility of __conflict__ be
 You can have a look at a __graph of the current branches__ here: https://github.com/namibmap/IPPR/network
 
 Also installing something like __[SourceTree](https://www.sourcetreeapp.com)__ or similar could help if you prefer using a GUI instead of commands.
-
