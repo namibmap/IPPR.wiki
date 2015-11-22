@@ -1,4 +1,4 @@
-###Some info for new volunteers:
+Some info for new volunteers:
 
 * Check [here](https://github.com/namibmap/IPPR/wiki/CurrentVolunteers) the list of __current volunteers and general info on how we work__.
 * Find [here](https://github.com/namibmap/IPPR/wiki/HowToAddCodeToTheRepo) the procedure we follow to add code to the repo.
