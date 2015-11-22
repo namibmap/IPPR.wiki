@@ -13,6 +13,7 @@ This is the list of __active volunteers__ as of Nov 2015:
 * __Nivedita__ - Just came back from holidays, getting up to speed with things.
 * __Karen__ - Front-end dev.
 * __Francesca__ - Data work, wants to learn Python.
+* __Rainey__ -
 
 These are inactive volunteers that might join again later on:
 
