@@ -1,7 +1,7 @@
 Some info for new volunteers:
 
 * Check [here](https://github.com/namibmap/IPPR/wiki/CurrentVolunteers) the list of __current volunteers and general info on how we work__.
-* Find [here](https://github.com/namibmap/IPPR/wiki/HowToAddCodeToTheRepo) the procedure we follow to add code to the repo.
+* Find [here](https://github.com/namibmap/IPPR/wiki/HowToAddCodeToTheRepo) the procedure we follow to __add code to the repo__.
 * __Credentials__ for CartoDB, GitHub, etc. are by now in an _Accounts_ email that needs to be forwarded to you. Ask someone if you don't have it yet.
 * The __mockups__ are in the mockup folder of the master branch in this repo.
 * The __data__ is in the data folder of the master branch in this repo.
