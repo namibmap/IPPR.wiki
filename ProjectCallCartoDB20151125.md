@@ -1,6 +1,9 @@
 ###Attendees:
 * Lesedi
 * Raquel
+* Rainey
+* Ruta
+* Fracesca
 
 ###Agenda:
 1 - Progress on first milestone. What's been done, what's left, challenges, what's needed from Lesedi to go on.
