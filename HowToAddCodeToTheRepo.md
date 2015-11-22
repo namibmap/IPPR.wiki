@@ -3,7 +3,7 @@
 We are working on __different branches__:
 * `master` contains the code that is delivered. We should only merge back to master when there is a new release of we have finalised a milestone. This is the code that would go in the server.
 * `develop` is the parent branch of all the work we do. The rest of the branches branch out from this one and once finished are merged back to it. 
-* `feature/describingNameOfWhatYoureDoing` is the names of the branches we should be working on individually.
+* `feature/describingNameOfWhatYoureDoing` is the names of the branches we should be working on individually. As mentioned, this feature branch should branch from `develop`.
 
 These are the __steps to follow__ to add code to the repo:
 
