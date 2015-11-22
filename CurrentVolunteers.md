@@ -10,7 +10,7 @@ This is the list of __active volunteers__ as of Nov 2015:
 * __Ruta__ - Back-end lead.
 * __Funmi__ - Front-end lead.
 * __Raquel__ - Data lead (data analysis, visualisation and CartoDB stuff).
-* __Nivedita__ - Just came back from holidays, getting up to speed with things.
+* __Nivedita__ - Just came back from holidays, getting up to speed with things. Offered to be tech lead as well.
 * __Karen__ - Front-end dev.
 * __Francesca__ - Data work, wants to learn Python.
 * __Rainey__ -
