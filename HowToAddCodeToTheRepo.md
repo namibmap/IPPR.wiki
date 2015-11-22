@@ -1,0 +1,22 @@
+###How to add code to the repo:
+ 
+We are working on __different branches__:
+* `master` contains the code that is delivered. We should only merge back to master when there is a new release of we have finalised a milestone. This is the code that would go in the server.
+* `develop` is the parent branch of all the work we do. The rest of the branches branch out from this one and once finished are merged back to it. 
+* `feature/describingNameOfWhatYoureDoing` is the names of the branches we should be working on individually.
+
+These are the __steps to follow__ to add code to the repo:
+
+1. __Identify an issue__ you want to work on or __create a new one__ for the development you want to do [here](https://github.com/namibmap/IPPR/issues).
+ 1. If you want to work on an issue, filter by the __label__ `needs_volunteer`, choose an issue, remove the `needs_volunteer` label and assign it to yourself.
+ 1. If you identify an issue that is __not recorded yet__ but __you can't work on it__ for whatever reason, create an issue with the `needs_volunteer` label for others to do. You can optionally add more labels that apply and assign it to a milestone you consider.
+1. Create a __new branch out of the `develop` branch__ (so you first do `git checkout develop`, then do `git checkout -b <name of new branch>`.
+ 1. We are making the work in __feature branches__, meaning we name them `feature/whatevertheaimofthisbranchis`.
+1. When finished, ask for a __pull request__ and label it with `needs_volunteer` or assign to someone directly.
+1. The person assigned looks through the code, makes comments, the author changes things if needed, and when ready, __merges with `develop` and deletes the feature branch__. See all PRs [here](https://github.com/namibmap/IPPR/pulls?utf8=✓&q=is%3Apr).
+
+We meet face to face every week, so if there is a possibility of __conflict__ between two branches, the best would be to solve the conflicts on the weekly meeting, or otherwise via Slack/Skype with the author the conflicting changes.
+
+You can have a look at a __graph of the current branches__ here: https://github.com/namibmap/IPPR/network
+
+Also installing something like __[SourceTree](https://www.sourcetreeapp.com)__ or similar could help if you prefer using a GUI instead of commands.
