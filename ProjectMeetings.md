@@ -1,7 +1,9 @@
 
 
 
-* Team face2face meetup - week of 23rd Nov. See [agenda](https://github.com/namibmap/IPPR/issues/56) and notes (pending)
+* Team face2face meetup - week of 7th Dec. See [doodle poll](http://doodle.com/poll/n7is2ra4wd2d57ba), [agenda](https://github.com/namibmap/IPPR/issues/56), and notes (pending)
+
+* Skype project call with Lesedi - week of 30th Nov. See [doodle poll](http://doodle.com/poll/t9kvuw3asy5u6zk2) and [notes](pending).
 
 * CartoDB call with Lesedi - week of 23rd Nov. See [doodle poll](http://doodle.com/poll/qpc9wmyviqbprdue), [agenda](https://github.com/namibmap/IPPR/issues/10) and [notes](https://github.com/namibmap/IPPR/wiki/ProjectCallCartoDB20151125).
  
@@ -15,4 +17,4 @@
 
 * Team face2face meetup - 28 October 2015. See [agenda](https://github.com/namibmap/IPPR/issues/12) and [notes](https://github.com/namibmap/IPPR/wiki/ProjectMeetings20151028).
 
-* Skype call with Lesedi - 26 October 2015. See [doodle poll](http://doodle.com/poll/inxa6uwnytg72gfgnmm3stta/admin#table) and [notes](https://github.com/namibmap/IPPR/issues/4).  
+* Skype project call with Lesedi - 26 October 2015. See [doodle poll](http://doodle.com/poll/inxa6uwnytg72gfgnmm3stta/admin#table) and [notes](https://github.com/namibmap/IPPR/issues/4).  
