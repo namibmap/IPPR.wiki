@@ -9,3 +9,4 @@ Some info for new volunteers:
 * There is a __Slack__ channel in the WHFNP Slack team. Ask for an invite at help@womenhackfornonprofits.com and then look for the `#matchbox-ippr` channel. Notifications sent by GitHub are in `#matchbox-ippr-notific`
 * Our project owner is __Lesedi Bewlay__ ([@lbewlay](https://github.com/lbewlay)), based in Botswana. We normally talk once a month via Skype.
 * The __live__ (staging) __website__ is [here](http://45.55.35.212/ippr/license_holders.html).
+* The live data from the cadastre that we use to populate the CartoDB tables is [here](http://data.pudo.org/flexicadastre/). 
