@@ -35,13 +35,14 @@ Lesedi @lesedi :
 
 Raquel @raquel
 
-1) 
+* Issue #64 (https://github.com/namibmap/IPPR/issues/64) 
+* Issue #42 (https://github.com/namibmap/IPPR/issues/42)
 
 Funmi @funmi
 
 Nivedita @nsetru  
 
-* Issue 72 https://github.com/namibmap/IPPR/issues/72
-* Issue 69 https://github.com/namibmap/IPPR/issues/69
+* Issue #72 https://github.com/namibmap/IPPR/issues/72
+* Issue #69 https://github.com/namibmap/IPPR/issues/69
 * Create a new issue for implementing search functionality and continue working on it
  
