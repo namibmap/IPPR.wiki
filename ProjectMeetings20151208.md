@@ -41,7 +41,7 @@ Funmi @funmi
 
 Nivedita @nsetru  
 
-1) Issue 72 https://github.com/namibmap/IPPR/issues/72
-2) Issue 69 https://github.com/namibmap/IPPR/issues/69
-3) Create a new issue for implementing search functionality and continue working on it
+1. Issue 72 https://github.com/namibmap/IPPR/issues/72
+2. Issue 69 https://github.com/namibmap/IPPR/issues/69
+3. Create a new issue for implementing search functionality and continue working on it
  
