@@ -26,5 +26,18 @@ Summary
 
 Action Points 
 
-To be edited
+Lesedi @lesedi : 
+
+1) Update source documents to make sure they are uptodate
+2) Chat with new users regarding their approach and find out whether its feasible with our approach. Arrange a call with the entire team. Provide access to the repo for new users plus any development should be in separate branch that will branch off from current master
+3) A new wiki page with to be functionalities of current License Holders page to be create and updated 
+4) Map columns from Flexicadastre to MySQL tables
+
+Raquel @raquel
+
+1) 
+
+Funmi @funmi
+
+Nivedita @nsetru  
  
