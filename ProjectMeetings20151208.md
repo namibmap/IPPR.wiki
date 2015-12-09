@@ -28,10 +28,10 @@ Action Points
 
 Lesedi @lesedi : 
 
-1) Update source documents to make sure they are uptodate
-2) Chat with new users regarding their approach and find out whether its feasible with our approach. Arrange a call with the entire team. Provide access to the repo for new users plus any development should be in separate branch that will branch off from current master
-3) A new wiki page with to be functionalities of current License Holders page to be create and updated 
-4) Map columns from Flexicadastre to MySQL tables
+* Update source documents to make sure they are uptodate
+* Chat with new users regarding their approach and find out whether its feasible with our approach. Arrange a call with the entire team. Provide access to the repo for new users plus any development should be in separate branch that will branch off from current master
+* A new wiki page with to be functionalities of current License Holders page to be create and updated 
+* Map columns from Flexicadastre to MySQL tables
 
 Raquel @raquel
 
@@ -41,7 +41,7 @@ Funmi @funmi
 
 Nivedita @nsetru  
 
-1. Issue 72 https://github.com/namibmap/IPPR/issues/72
-2. Issue 69 https://github.com/namibmap/IPPR/issues/69
-3. Create a new issue for implementing search functionality and continue working on it
+* Issue 72 https://github.com/namibmap/IPPR/issues/72
+* Issue 69 https://github.com/namibmap/IPPR/issues/69
+* Create a new issue for implementing search functionality and continue working on it
  
