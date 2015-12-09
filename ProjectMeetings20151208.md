@@ -26,7 +26,7 @@ Summary
 
 Action Points 
 
-Lesedi @lesedi : 
+Lesedi @lesedi 
 
 * Update source documents to make sure they are uptodate
 * Chat with new users regarding their approach and find out whether its feasible with our approach. Arrange a call with the entire team. Provide access to the repo for new users plus any development should be in separate branch that will branch off from current master
@@ -35,10 +35,13 @@ Lesedi @lesedi :
 
 Raquel @raquel
 
-* Issue #64 (https://github.com/namibmap/IPPR/issues/64) 
-* Issue #42 (https://github.com/namibmap/IPPR/issues/42)
+* Issue #64 https://github.com/namibmap/IPPR/issues/64
+* Issue #42 https://github.com/namibmap/IPPR/issues/42
 
 Funmi @funmi
+
+* Issue #40 https://github.com/namibmap/IPPR/issues/40
+* Issue #41 https://github.com/namibmap/IPPR/issues/41
 
 Nivedita @nsetru  
 
