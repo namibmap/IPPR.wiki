@@ -1,9 +1,9 @@
 Attendees :
 
-Funmi
-Raquel
-Nivedita
-Lesedi
+* Funmi
+* Raquel
+* Nivedita
+* Lesedi
 
 Agenda : 
 
