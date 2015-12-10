@@ -23,6 +23,7 @@ Additional Agenda Points
 - Point 4 : Will be sent to Raquel from Lesedi
 - Point 5 : Source of data is public.The source of the data is mostly coming from registrar office with scanned documents and some publicly available information
 - Point 6 : Employees from Matchbox team
+- Liaise with Karen to get an update on issues she is been working on and update the branch she is been working with all latest changes.  
 
 **Action Points** 
 
