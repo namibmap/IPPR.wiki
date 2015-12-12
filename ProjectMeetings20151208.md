@@ -21,7 +21,7 @@ Additional Agenda Points
 
 - Point 2 & 3 : Progress with front-end and resolve all outstanding issues for 'milestone 1'. Lesedi confirmed that - we will not take-up the task of re-doing UX at the moment. May be could be reconsidered at later stages.
 - Point 4 : Will be sent to Raquel from Lesedi
-- Point 5 : Source of data is public.The source of the data is mostly coming from registrar office with scanned documents and some publicly available information. But, we didn't get any update on specific links the data is extracted from. We went bit off topic while discussing this point. 
+- Point 5 : Source of data is public.The source of the data is mostly coming from registry office with scanned documents and some publicly available information. But, we didn't get any update on specific links the data is extracted from. The data about Namibian companies comes from Namibia's registry office. The polygons and description data about concessions comes from Namibia's cadastre, and the data about changes in companies' leadership comes from a friend of Lesedi's who is a researcher on ... not sure if he said oil companies and stock exchange stuff? We went bit off topic while discussing this point. 
 - Point 6 : Employees from Matchbox team
 - Liaise with Karen to get an update on issues she is been working on and update the branch she is been working with all latest changes.  
 
