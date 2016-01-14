@@ -2,7 +2,7 @@ We are a group of woman volunteers from [Women Hack For Non Profits](http://www.
 
 Our project owner is __Lesedi Bewlay ([@lbewlay](https://github.com/lbewlay))__, who is currently based in Botswana working on The Matchbox Project.
 
-The latest development code is visible on the project website: http://www.namibiaopenoil.org:3000
+The latest development code is visible on the project website: http://www.namibiaopenoil.org:3000 (requires password).
 
 --
 
