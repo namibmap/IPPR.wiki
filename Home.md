@@ -18,8 +18,7 @@ The project will develop a system that simplifies the process of turning oil and
 --
 
 ### Some links of interest:
-* Information for new volunteers including who are the current volunteers and how we do work [here](https://github.com/namibmap/IPPR/wiki/NewVolunteers).
+* Information for [new volunteers](https://github.com/namibmap/IPPR/wiki/NewVolunteers).
 * Namibia's IPPR [official website](http://www.ippr.org.na/).
 * Namibia's IPPR [Facebook page](https://www.facebook.com/ipprnamibia/).
-* [Petroleum Licensing](https://en.wikipedia.org/wiki/Petroleum_licensing).
-* [CartoDB's account](map.cartodb.com).
+* General information about [Petroleum Licensing](https://en.wikipedia.org/wiki/Petroleum_licensing).
