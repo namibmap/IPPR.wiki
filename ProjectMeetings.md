@@ -1,3 +1,4 @@
+* Skype project call with Lesedi - Jan (date TBD). See [doodle poll](http://doodle.com/poll/ycgpkcksz5qe64xs), agenda (TBD), and notes (pending)
 
 * Team face2face meetup - week of 22nd Jan. See [doodle poll](http://doodle.com/poll/tz9z23cctadnu83a) and notes (pending)
 
