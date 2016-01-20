@@ -19,5 +19,6 @@ Some info for new volunteers:
 * [jQuery](https://jquery.com/) - front end
 * [ejs](https://www.npmjs.com/package/ejs) - JavaScript templating
 * [Leaflet](http://leafletjs.com/) - visualization
+* [Boostrap](http://getbootstrap.com/) - responsive CSS
 * [GitHub](https://github.com/namibmap/IPPR) - project management
 * [Slack](http://whfnp-slackreg.herokuapp.com/) - team communication
