@@ -9,7 +9,7 @@ The latest development code is visible on the project website: http://www.transp
 Here's an extract from [Matchbox's website](https://thematchbox.io/#currentpartners) about the project:
 
 ### The Organization
-The __Namibia's Institute for Public Policy Research (IPPR)__ is an organisation with a mission to deliver independent, analytical, and critical research into social, political and economic issues that affect development in Namibia.
+The [__Namibia's Institute for Public Policy Research (IPPR)__](https://github.com/namibmap/IPPR/wiki/Glossary#ippr) is an organisation with a mission to deliver independent, analytical, and critical research into social, political and economic issues that affect development in Namibia.
 
 ### The Project
 __The goal of the IPPR project is to map trends in allocation of Petroleum Exploration Licences (PELS) in Namibia__. By structuring and mapping data, details, trends and connections in this sector, IPPR will work to open up a system that is currently opaque and vulnerable to corruption.
