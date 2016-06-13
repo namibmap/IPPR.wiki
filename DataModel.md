@@ -12,12 +12,12 @@ Note: MySQL was part of the original project spec; I’m not sure if there were 
 
 ## Licenses and Concessions
 
-Each license consists of a number of concessions.  The license is identified by license number (e.g. PEL0034). As a matter of style, the current data model assigns separate primary keys to each object rather than meaningful identifiers such as license numbers, company registration numbers etc.
+Each [license](https://github.com/namibmap/IPPR/wiki/Glossary#pel) consists of a number of [concessions](https://github.com/namibmap/IPPR/wiki/Glossary#concessions).  The license is identified by license number (e.g. PEL0034). As a matter of style, the current data model assigns separate primary keys to each object rather than meaningful identifiers such as license numbers, company registration numbers etc.
 
 
 ## License holdings
 
-To model both the current state of license ownership, and the historical state, a separate table license_holdings is used, with start and end dates marking the validity of the ownership record. Start and end dates throughout the data model work as such:
+To model both the current state of [license](https://github.com/namibmap/IPPR/wiki/Glossary#pel) ownership, and the historical state, a separate table license_holdings is used, with start and end dates marking the validity of the ownership record. Start and end dates throughout the data model work as such:
 
 A null start date means that the object existed at the start of the period of interest. For a license holding, this means that the government ‘owned’ it before it was granted.
 A null end date means that the object exists at the present time.
@@ -26,9 +26,9 @@ Where date_approximate is true (a TINYINT of 1 in MySQL), the date entered is no
 
 ##Transfers
 
-There is a certain degree of denormalization in the current data model, in order to make querying simpler (at the cost of application complexity, of course!).
+There is a certain degree of [denormalization](https://github.com/namibmap/IPPR/wiki/Glossary#denormalization) in the current data model, in order to make [querying](https://github.com/namibmap/IPPR/wiki/Glossary#queries) simpler (at the cost of application complexity, of course!).
 
-Transfers is one example. Whereas license_holdings models license ownership state, transfers models the change of state. That means that during data entry of a change in license ownership, for example, the application would be expected to update the existing row in the license_holdings table to show a new end date, insert a new license_holdings row to represent the new ownership, and insert a new transfers row to represent the change in ownership.
+Transfers is one example. Whereas license_holdings models [license](https://github.com/namibmap/IPPR/wiki/Glossary#pel) ownership state, transfers models the change of state. That means that during data entry of a change in license ownership, for example, the application would be expected to update the existing row in the license_holdings table to show a new end date, insert a new license_holdings row to represent the new ownership, and insert a new transfers row to represent the change in ownership.
 
 It may be that this complexity can be removed, and modelling the state itself is sufficient, but my reading of the questions being asked of the data suggests that the ability to query change in state is necessary, and pulling this from the license_holdings table could be tricky.
 
@@ -42,11 +42,11 @@ The operators table models the current and historical state of the company opera
 
 The concept of a company has expanded to cover any entity, governmental or otherwise. 
 
-A company has a Jurisdiction, which may be in a Tax haven. 
+A company has a Jurisdiction, which may be in a [Tax haven](https://github.com/namibmap/IPPR/wiki/Glossary#offshore-tax-haven). 
 
-Companies have ownership relationships with each other. One company may own part of another, and both companies could conceivably own a stake in a license. So in addition to Transfers of ownerships of licenses between companies, we also have to consider transfers of Company Holdings between companies. In this way, a single license may potentially have multiple companies (both governmental and commercial) involved as stakeholders, a company involved as an Operator and multiple companies involved as parent companies of some of the stakeholders.
+Companies have ownership relationships with each other. One company may own part of another, and both companies could conceivably own a stake in a [license](https://github.com/namibmap/IPPR/wiki/Glossary#pel). So in addition to Transfers of ownerships of licenses between companies, we also have to consider transfers of Company Holdings between companies. In this way, a single license may potentially have multiple companies (both governmental and commercial) involved as stakeholders, a company involved as an Operator and multiple companies involved as parent companies of some of the stakeholders.
 
-The company_holdings table models the ownership in a tree structure. This part of the data model is deliberately incomplete as MySQL doesn’t  provide tools for managing or querying arbitrary tree structures, and if a nested set structure is used it is likely to be application-specific. Hopefully the structure that is there already provides enough to get started with, and the implementation can be worked out by the application developers!
+The company_holdings table models the ownership in a tree structure. This part of the data model is deliberately incomplete as MySQL doesn’t  provide tools for managing or [querying](https://github.com/namibmap/IPPR/wiki/Glossary#queries) arbitrary tree structures, and if a nested set structure is used it is likely to be application-specific. Hopefully the structure that is there already provides enough to get started with, and the implementation can be worked out by the application developers!
 
 
 ##People, roles and relationships
@@ -57,13 +57,11 @@ Further, people may have relationships to each other (for example, family relati
 
 
 
-##Some illustrative queries
+##Some illustrative [queries](https://github.com/namibmap/IPPR/wiki/Glossary#queries)
 
 
-An unpacking of each company involved in a PEL either as an licence
-holder, operator, or minority interest. This would include details on
-company headquarters, principals, shareholders/directors, links to
-further information
+An unpacking of each company involved in a [PEL](https://github.com/namibmap/IPPR/wiki/Glossary#pel) either as an licence holder, operator, or minority interest. This would include details on
+company headquarters, [principals](https://github.com/namibmap/IPPR/wiki/Glossary#company-principals), shareholders/directors, links to further information.
 
 _SELECT * FROM license_holdings _
 _LEFT JOIN licenses ON (license_holdings.license_holding_license_id = licenses.license_id) _
@@ -90,8 +88,7 @@ _INNER JOIN roles r ON (l.role_company_id != r.role_company_id AND l.role_person
 Information on historic changes of ownership among these companies
 (going back to 2008 at least) in terms of people but also shareholdings
 (percentages). Information should be viewable/accessible from various
-starting points i.e.. PEL, licence block, company, individual, Namibian
-or foreign etc
+starting points i.e.. [PEL](https://github.com/namibmap/IPPR/wiki/Glossary#pel), licence block, company, individual, Namibian or foreign etc.
 
 _SELECT * FROM company_holdings;_
 
@@ -101,7 +98,7 @@ _SELECT * FROM licenses _
 _INNER JOIN license_holdings ON (license_holdings.license_holding_license_id = licenses.license_id) _
 _WHERE license_holdings.license_holding_company_id = 42;_
 
-Most transparent PELs (i.e where public info is available).
+Most transparent [PELs](https://github.com/namibmap/IPPR/wiki/Glossary#pel) (i.e where public info is available).
 
 _SELECT * FROM companies _
 _LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) _
@@ -109,8 +106,7 @@ _LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.t
 _ORDER BY companies.company_untraceable ASC, tax_havens.tax_haven_secrecy_score ASC_
 
 Most secretive (Namibian companies that can't be traced at the
-Registrar of Companies here and those international ones based in
-offshore tax havens like the Bermudas, Virgin Islands etc)
+[Registrar of Companies](https://github.com/namibmap/IPPR/wiki/Glossary#registrar-of-companies) here and those international ones based in [offshore tax havens](https://github.com/namibmap/IPPR/wiki/Glossary#offshore-tax-havens) like the Bermudas, Virgin Islands etc)
 
 _SELECT * FROM companies _
 _LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) _
