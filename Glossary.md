@@ -63,7 +63,3 @@ Generic term for a geographical area outside the jurisdiction of one's home coun
 **Company Principals**<a name="company-principals"></a>  
 
 Principals have different roles depending on the nature of an individual business, but the universal responsibility of a commercial business principal is significant influence. Some principals are also the founder, owner and CEO. Others own a large portion of company equity and sign off on major decisions. Some principals are simply considered major parties to a business transaction. Many legal documents designate a "principal," the majority of which refer to someone with decision-making authority. [More info.](http://www.investopedia.com/ask/answers/070815/what-are-responsibilities-principal-company.asp)  
-
---
-
-[Want to add to the glossary?](https://github.com/namibmap/IPPR/wiki/How-to-Add-to-the-Glossary)
