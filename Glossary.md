@@ -14,10 +14,10 @@ In computing, denormalization is the process of attempting to optimize the read 
 
 --
 
-**Institute for Public Policy Research (Namibia)**<a name="ippr"></a>  
+**Institute for Public Policy Research (Namibia)**
 
 The Institute for Public Policy Research (IPPR) was officially launched in April 2001 as a not-for-profit organisation with a mission to deliver independent, analytical, critical yet constructive research into social, political and economic issues that affect development in Namibia. The IPPR was established in the belief that free and critical debate informed by quality research promotes development. [More info.](http://www.ippr.org.na/?q=about)  
-
+<a name="ippr"></a>  
 --
 **Offshore Tax Haven**<a name="offshore-tax-haven"></a>  
 
