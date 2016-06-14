@@ -8,7 +8,7 @@ Some info for new volunteers:
 * There is a Google Drive with the presentations, some old outdated spreadsheets sent by Lesedi, a user requirements doc that is also deprecated, and other stuff. You can ask someone to share that if you are curious.
 * There is a __Slack__ channel in the WHFNP Slack team. [Join here](http://whfnp-slackreg.herokuapp.com) and then look for the `#matchbox-ippr` channel. Notifications sent by GitHub are in `#matchbox-ippr-notific`
 * Our project owner is __Lesedi Bewlay__ ([@lbewlay](https://github.com/lbewlay)), based in Botswana. We normally talk once a month via Skype.
-* The __live__ (staging) __website__ is [here](http://www.namibiaopenoil.org:3000/).
+* The __live__ (staging) __website__ is [here](http://www.transparentoil.org/).
 * The live data from the cadastre that we use to populate the CartoDB tables is [here](http://data.pudo.org/flexicadastre/). 
 
 ### Current Technology Stack
