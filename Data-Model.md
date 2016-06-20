@@ -63,15 +63,15 @@ Further, people may have relationships to each other (for example, family relati
 An unpacking of each company involved in a [PEL](https://github.com/namibmap/IPPR/wiki/Glossary#pel) either as an licence holder, operator, or minority interest. This would include details on
 company headquarters, [principals](https://github.com/namibmap/IPPR/wiki/Glossary#company-principals), shareholders/directors, links to further information.
 
-_SELECT * FROM license_holdings _
-_LEFT JOIN licenses ON (license_holdings.license_holding_license_id = licenses.license_id) _
-_LEFT JOIN companies ON (license_holdings.license_holding_company_id = companies.company_id) _
-	_WHERE license_holdings.license_holding_end_date IS NULL;_
+SELECT * FROM license_holdings  
+LEFT JOIN licenses ON (license_holdings.license_holding_license_id = licenses.license_id)  
+LEFT JOIN companies ON (license_holdings.license_holding_company_id = companies.company_id)  
+	WHERE license_holdings.license_holding_end_date IS NULL;  
 
-_SELECT * FROM operators_
-	_LEFT JOIN licenses ON (operators.operator_license_id = licenses.license_id)_
-	_LEFT JOIN companies ON (operators.operator_company_id = companies.company_id)_
-	_WHERE operators.operator_end_date IS NULL;_
+SELECT * FROM operators  
+LEFT JOIN licenses ON (operators.operator_license_id = licenses.license_id)  
+LEFT JOIN companies ON (operators.operator_company_id = companies.company_id)  
+	WHERE operators.operator_end_date IS NULL;
 
 _SELECT * FROM roles _
 	_LEFT JOIN people ON (people.person_id = roles.role_person_id) _
