@@ -12,7 +12,7 @@ Note: MySQL was part of the original project spec; I’m not sure if there were 
 
 ## Licenses and Concessions
 
-Each [license](https://github.com/namibmap/IPPR/wiki/Glossary#pel) consists of a number of [concessions](https://github.com/namibmap/IPPR/wiki/Glossary#concessions).  The license is identified by license number (e.g. PEL0034). As a matter of style, the current data model assigns separate primary keys to each object rather than meaningful identifiers such as license numbers, company registration numbers etc.
+Each [license](https://github.com/namibmap/IPPR/wiki/Glossary#pel) consists of a number of [concessions](https://github.com/namibmap/IPPR/wiki/Glossary#concessions).  The license is identified by license number (e.g. PEL0034). As a matter of style, the current data model assigns separate [primary keys](https://github.com/namibmap/IPPR/wiki/Glossary#primary-key) to each object rather than meaningful identifiers such as license numbers, company registration numbers etc.
 
 
 ## License holdings
