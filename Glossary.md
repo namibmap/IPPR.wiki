@@ -40,6 +40,12 @@ An exploration licence authorizes the holder of such licence to carry on exclusi
 In financial regulation, "politically exposed person" (PEP) is a term describing someone who has been entrusted with a prominent public function. A PEP generally presents a higher risk for potential involvement in bribery and corruption by virtue of their position and the influence that they may hold. [More info.](http://www.mme.gov.na/petroleum/exploration/)  
 
 --
+<a name="primary-key"></a>
+**Primary Key**
+
+A primary key is a special relational database table column (or combination of columns) designated to uniquely identify all table records. [More info.](https://www.techopedia.com/definition/5547/primary-key)  
+
+--
 <a name="queries"></a>
 **Queries**
 
