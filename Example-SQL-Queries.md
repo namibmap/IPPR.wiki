@@ -1,6 +1,6 @@
 ##Quick Intro
 
-**SQL** is a standard language for accessing databases. We use SQL [queries](https://github.com/namibmap/IPPR/wiki/Glossary/#queries) to retrieve information that we have stored previously in our databases. Although SQL format and syntax seems complicated, it is pretty easy to understand once you have a basic grasp of what is going on. A tutorial can be found [here](http://www.w3schools.com/sql/) and a good cheat sheet [here](http://www.cheat-sheets.org/sites/sql.su/) 
+**SQL** is a standard language for accessing databases. We use SQL [queries](https://github.com/namibmap/IPPR/wiki/Glossary/#queries) to retrieve information that we have stored previously in our databases ([download here](https://github.com/namibmap/IPPR/wiki/Download-Databases)). Although SQL format and syntax seems complicated, it is pretty easy to understand once you have a basic grasp of what is going on. A tutorial can be found [here](http://www.w3schools.com/sql/) and a good cheat sheet [here](http://www.cheat-sheets.org/sites/sql.su/). 
 
 ##Some illustrative [queries](https://github.com/namibmap/IPPR/wiki/Glossary#queries)
 
