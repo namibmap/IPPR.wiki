@@ -63,26 +63,34 @@ Further, people may have relationships to each other (for example, family relati
 An unpacking of each company involved in a [PEL](https://github.com/namibmap/IPPR/wiki/Glossary#pel) either as an licence holder, operator, or minority interest. This would include details on
 company headquarters, [principals](https://github.com/namibmap/IPPR/wiki/Glossary#company-principals), shareholders/directors, links to further information.
 
+<i>
 SELECT * FROM license_holdings  
 LEFT JOIN licenses ON (license_holdings.license_holding_license_id = licenses.license_id)  
-LEFT JOIN companies ON (license_holdings.license_holding_company_id = companies.company_id)  
-	WHERE license_holdings.license_holding_end_date IS NULL;  
+LEFT JOIN companies ON (license_holdings.license_holding_company_id = companies.company_id)   
+	WHERE license_holdings.license_holding_end_date IS NULL; 
+</i>
 
+<i>
 SELECT * FROM operators  
 LEFT JOIN licenses ON (operators.operator_license_id = licenses.license_id)  
 LEFT JOIN companies ON (operators.operator_company_id = companies.company_id)  
 	WHERE operators.operator_end_date IS NULL;
+</i>
 
-_SELECT * FROM roles _
-	_LEFT JOIN people ON (people.person_id = roles.role_person_id) _
-	_LEFT JOIN companies ON (roles.role_company_id = companies.company_id);_
+<i>
+SELECT * FROM roles  
+LEFT JOIN people ON (people.person_id = roles.role_person_id)  
+LEFT JOIN companies ON (roles.role_company_id = companies.company_id);  
+</i>
 
 
 Some means of making cross links i.e. when a name is linked to two or more companies or has been linked to other companies in the past
 
-_SELECT l.*, people.* FROM roles l_
-_INNER JOIN roles r ON (l.role_company_id != r.role_company_id AND l.role_person_id = r.role_person_id)_
-	_LEFT JOIN people ON (l.role_person_id = people.person_id)_
+<i>
+SELECT l.*, people.* FROM roles l  
+INNER JOIN roles r ON (l.role_company_id != r.role_company_id AND l.role_person_id = r.role_person_id)  
+LEFT JOIN people ON (l.role_person_id = people.person_id)  
+</i>
 
 
 Information on historic changes of ownership among these companies
@@ -90,31 +98,41 @@ Information on historic changes of ownership among these companies
 (percentages). Information should be viewable/accessible from various
 starting points i.e.. [PEL](https://github.com/namibmap/IPPR/wiki/Glossary#pel), licence block, company, individual, Namibian or foreign etc.
 
-_SELECT * FROM company_holdings;_
+<i>
+SELECT * FROM company_holdings;
+</i>
 
 Number of licenses in which NAMCOR has a share
 
-_SELECT * FROM licenses _
-_INNER JOIN license_holdings ON (license_holdings.license_holding_license_id = licenses.license_id) _
-_WHERE license_holdings.license_holding_company_id = 42;_
+<i>
+SELECT * FROM licenses  
+INNER JOIN license_holdings ON (license_holdings.license_holding_license_id = licenses.license_id)  
+WHERE license_holdings.license_holding_company_id = 42;  
+</i>
 
 Most transparent [PELs](https://github.com/namibmap/IPPR/wiki/Glossary#pel) (i.e where public info is available).
 
-_SELECT * FROM companies _
-_LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) _
-_LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)_
-_ORDER BY companies.company_untraceable ASC, tax_havens.tax_haven_secrecy_score ASC_
+<i>
+SELECT * FROM companies  
+LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id)  
+LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)  
+ORDER BY companies.company_untraceable ASC, tax_havens.tax_haven_secrecy_score ASC  
+</i>
 
 Most secretive (Namibian companies that can't be traced at the
 [Registrar of Companies](https://github.com/namibmap/IPPR/wiki/Glossary#registrar-of-companies) here and those international ones based in [offshore tax havens](https://github.com/namibmap/IPPR/wiki/Glossary#offshore-tax-havens) like the Bermudas, Virgin Islands etc)
 
-_SELECT * FROM companies _
-_LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id) _
-_LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)_
-_ORDER BY companies.company_untraceable DESC, tax_havens.tax_haven_secrecy_score DESC_
+<i>
+SELECT * FROM companies  
+LEFT JOIN jurisdictions ON (companies.company_jurisdiction_id = jurisdictions.jurisdiction_id)  
+LEFT JOIN tax_havens ON (jurisdictions.jurisdiction_tax_haven_id = tax_havens.tax_haven_id)  
+ORDER BY companies.company_untraceable DESC, tax_havens.tax_haven_secrecy_score DESC  
+</i>
 
 Timeline of a activity in terms of granting of licences and transfers
 of ownership
 
-_SELECT * FROM transfers;_
+<i>
+SELECT * FROM transfers;  
+</i>
 
