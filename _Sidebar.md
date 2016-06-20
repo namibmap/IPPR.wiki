@@ -6,4 +6,7 @@
 * [Data Model](https://github.com/namibmap/IPPR/wiki/Data-Model)
 * [Project Meetings](https://github.com/namibmap/IPPR/wiki/Project-Meetings)
 * [New Volunteers](https://github.com/namibmap/IPPR/wiki/New Volunteers)
-* [[Glossary]]
+* [[Glossary]]  
+
+--
+##[Download Databases](https://github.com/namibmap/IPPR/wiki/Download-Databases)
