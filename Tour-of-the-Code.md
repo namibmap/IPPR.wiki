@@ -9,24 +9,24 @@ Welcome to a tour of the code! Below is an explanation of the file structure of 
 There are five branches currently but the only one that really matters is [develop](https://github.com/namibmap/IPPR/tree/develop). The code the website is currently based on lives here. This is where all the changes to the code are made in the current phase of development.
 
 #[develop](https://github.com/namibmap/IPPR/tree/develop)
-<img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/develop.png?raw=true" width="900">
+<img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/updated%20develop.png?raw=true" width="900">
 
 This branch contains all the code for the website. Within the develop branch there are several files and folders:
 
 ###[data](https://github.com/namibmap/IPPR/tree/develop/data)
 
-This folder contains data on concessions that was gathered from 
+Contains data on concessions that was gathered from 
 http://portals.flexicadastre.com/Namibia/. This is only part of the data on the website and is linked with the company data stored in the CartoDB database. 
 
 ###[mockups](https://github.com/namibmap/IPPR/tree/develop/mockups)
 
-This folder contains the mockups [(definition here)](https://github.com/namibmap/IPPR/wiki/Glossary/#website-mockups) for the site.  
+Contains the mockups [(definition here)](https://github.com/namibmap/IPPR/wiki/Glossary/#website-mockups) for the site.  
 
 ###[public](https://github.com/namibmap/IPPR/tree/develop/public)
 
 <img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/Public%20folder.png" width="900">
 
-This folder contains the [css](https://github.com/namibmap/IPPR/tree/develop/public/css), [fonts](https://github.com/namibmap/IPPR/tree/develop/public/fonts), and [js](https://github.com/namibmap/IPPR/tree/develop/public/js) folders.  
+Contains the [css](https://github.com/namibmap/IPPR/tree/develop/public/css), [fonts](https://github.com/namibmap/IPPR/tree/develop/public/fonts), and [js](https://github.com/namibmap/IPPR/tree/develop/public/js) folders.  
 
 * [css:](https://github.com/namibmap/IPPR/tree/develop/public/css) contains the styling files for the frontend   
 * [fonts:](https://github.com/namibmap/IPPR/tree/develop/public/fonts) contains icons and fonts for the frontend  
@@ -36,7 +36,32 @@ This folder contains the [css](https://github.com/namibmap/IPPR/tree/develop/pub
 
 <img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/Views.png?raw=true" width="900">
 
-This folder contains the [pages](https://github.com/namibmap/IPPR/tree/develop/views/pages) and [partials](https://github.com/namibmap/IPPR/tree/develop/views/partials) folders, which contain all of the frontend files (in html and javascript) for displaying data on the webpages.
+Contains the [pages](https://github.com/namibmap/IPPR/tree/develop/views/pages) and [partials](https://github.com/namibmap/IPPR/tree/develop/views/partials) folders, which contain all of the frontend files (in html and javascript) for displaying data on the webpages.
 
 * [pages](https://github.com/namibmap/IPPR/tree/develop/views/pages): contains the main page (home page)
 * [partials](https://github.com/namibmap/IPPR/tree/develop/views/partials): contains the rest of the pages
+
+###[wiki](https://github.com/namibmap/IPPR/tree/develop/wiki/images)
+
+Contains the files used in the wiki, including a folder for images. 
+
+###[.gitignore](https://github.com/namibmap/IPPR/blob/develop/.gitignore)
+
+Specifies intentionally untracked files that Git should ignore.
+
+###[README.md](https://github.com/namibmap/IPPR/blob/develop/README.md)
+
+Contains information about the current state of the code and how to contribute.
+
+###[data-service.js](https://github.com/namibmap/IPPR/blob/develop/data-service.js)
+
+Pulls all the data from the CartoDB backend and writes it to a JSON file, which is then used to feed the website company data, license data, and the geo referenced data so that it can create the maps. It creates a file called GeoData.json. 
+
+###[package.json](https://github.com/namibmap/IPPR/blob/develop/package.json)
+
+Contains descriptions for the JSON file (not very important. 
+
+###[server.js](https://github.com/namibmap/IPPR/blob/develop/server.js)
+
+Initializes the webserver (based on the node.js framework). The main configuration here is the port numbers which can be changed.
+
