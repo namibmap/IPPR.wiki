@@ -35,6 +35,12 @@ In computing, denormalization is the process of attempting to optimize the read 
 Front-end web development, also known as client-side development, is the practice of producing HTML, CSS and JavaScript for a website or web application so that a user can see and interact with them directly. [More info.](https://en.wikipedia.org/wiki/Front-end_web_development)
 
 --
+<a name="git"></a>
+**Git**
+
+Git is a version control system that is used for software development and other version control tasks. As a distributed revision control system it is aimed at speed, data integrity, and support for distributed, non-linear workflows. [More info.](https://en.wikipedia.org/wiki/Git_(software))
+
+--
 <a name="html"></a>
 **HTML**
 
