@@ -17,6 +17,12 @@ Principals have different roles depending on the nature of an individual busines
 In the oil and gas industry, a concession generally means a government or a government agency has granted a plot of land to a company or group of companies to conduct hydrocarbon exploration, development, or production activities. [More info.](https://www.caseyresearch.com/resource-dictionary/definition/concession)   
 
 --
+<a name="css"></a>
+**CSS**
+
+CSS (Cascading Style Sheets) is a style sheet language used for describing the presentation of a document written in a markup language. CSS is designed primarily to enable the separation of document content from document presentation, including aspects such as the layout, colors, and fonts. [More info.](https://en.wikipedia.org/wiki/Cascading_Style_Sheets)
+
+--
 <a name="denormalization"></a>
 **Denormalization**
 
@@ -29,16 +35,34 @@ In computing, denormalization is the process of attempting to optimize the read 
 Front-end web development, also known as client-side development, is the practice of producing HTML, CSS and JavaScript for a website or web application so that a user can see and interact with them directly. [More info.](https://en.wikipedia.org/wiki/Front-end_web_development)
 
 --
+<a name="html"></a>
+**HTML**
+
+HTML (HyperText Markup Language) is the standard markup language used to create web pages. Along with CSS, and JavaScript, HTML is a cornerstone technology used to create web pages, as well as to create user interfaces for mobile and web applications. Web browsers can read HTML files and render them into visible or audible web pages. [More info.](https://en.wikipedia.org/wiki/HTML)
+
+--
 <a name="ippr"></a>
 **Institute for Public Policy Research (Namibia)**
 
 The Institute for Public Policy Research (IPPR) was officially launched in April 2001 as a not-for-profit organisation with a mission to deliver independent, analytical, critical yet constructive research into social, political and economic issues that affect development in Namibia. The IPPR was established in the belief that free and critical debate informed by quality research promotes development. [More info.](http://www.ippr.org.na/?q=about)  
 
 --
+<a name="javascript"></a>
+**JavaScript**
+
+JavaScript is a high-level, dynamic, untyped, and interpreted programming language. Alongside HTML and CSS, it is one of the three core technologies of World Wide Web content production; the majority of websites employ it and it is supported by all modern Web browsers without plug-ins. [More info.](https://en.wikipedia.org/wiki/JavaScript)
+
+--
 <a name="json"></a>
 **JSON**
 
 JSON is an open-standard format that uses human-readable text to transmit data objects consisting of attribute–value pairs. [More info.](https://en.wikipedia.org/wiki/JSON)
+
+--
+<a name="node.js"></a>
+**Node.js**
+
+Node.js is an open-source, cross-platform runtime environment for developing server-side Web applications. Although Node.js is not a JavaScript framework, many of its basic modules are written in JavaScript, and developers can write new modules in JavaScript. [More info.](https://en.wikipedia.org/wiki/Node.js)
 
 --
 <a name="offshore-tax-haven"></a>
@@ -87,6 +111,12 @@ A non-profit organization that investigates and supports the effective use of da
 **The Matchbox Project**
 
 The engine room launched the Matchbox Pilot Program to test and systematize a core part of our approach: providing demand-driven data and technology support for social change initiatives around the world. The Matchbox Pilot Program was launched in 2014 and focused on transparency and accountability initiatives in Latin America and Southern Africa. [More info.](https://www.theengineroom.org/projects/partnerships-project/)  
+
+--
+<a name="webserver"></a>
+**Webserver**
+
+A Web server is a program that uses HTTP (Hypertext Transfer Protocol) to serve the files that form Web pages to users, in response to their requests, which are forwarded by their computers' HTTP clients. [More info.](http://whatis.techtarget.com/definition/Web-server)
 
 --
 <a name="website-mockups"></a>
