@@ -20,5 +20,14 @@ http://portals.flexicadastre.com/Namibia/. This is only part of the data on the 
 
 ###[mockups](https://github.com/namibmap/IPPR/tree/develop/mockups)
 
-This folder contains the mockups [definition here](https://github.com/namibmap/IPPR/wiki/Glossary/#website-mockups) for the site.  
-## I need to find... 
+This folder contains the mockups [(definition here)](https://github.com/namibmap/IPPR/wiki/Glossary/#website-mockups) for the site.  
+
+###[public](https://github.com/namibmap/IPPR/tree/develop/public)
+
+<img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/Public%20folder.png" width="900">
+
+This folder contains the [css](https://github.com/namibmap/IPPR/tree/develop/public/css), [fonts](https://github.com/namibmap/IPPR/tree/develop/public/fonts), and [js](https://github.com/namibmap/IPPR/tree/develop/public/js) folders.  
+
+* [css:](https://github.com/namibmap/IPPR/tree/develop/public/css) contains the styling files for the frontend   
+* [fonts:](https://github.com/namibmap/IPPR/tree/develop/public/fonts) contains icons and fonts for the frontend  
+* [js:](https://github.com/namibmap/IPPR/tree/develop/public/js) contains helper files that process data on the frontend. display-concessions-map.js is used to process the JSON file into a visual map using the CartoDB API.
