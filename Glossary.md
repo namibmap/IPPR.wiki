@@ -1,3 +1,10 @@
+<a name="cartodb"></a>
+**CartoDB**  
+
+CartoDB is a Software as a Service (SaaS) cloud computing platform that provides GIS and web mapping tools for display in a web browser. [More info.](https://en.wikipedia.org/wiki/CartoDB)
+
+--
+
 <a name="company-principals"></a> 
 **Company Principals** 
 
