@@ -29,6 +29,12 @@ In computing, denormalization is the process of attempting to optimize the read 
 The Institute for Public Policy Research (IPPR) was officially launched in April 2001 as a not-for-profit organisation with a mission to deliver independent, analytical, critical yet constructive research into social, political and economic issues that affect development in Namibia. The IPPR was established in the belief that free and critical debate informed by quality research promotes development. [More info.](http://www.ippr.org.na/?q=about)  
 
 --
+<a name="json"></a>
+**JSON**
+
+JSON is an open-standard format that uses human-readable text to transmit data objects consisting of attribute–value pairs. [More info.](https://en.wikipedia.org/wiki/JSON)
+
+--
 <a name="offshore-tax-haven"></a>
 **Offshore Tax Haven**
 
