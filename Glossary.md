@@ -23,6 +23,10 @@ In the oil and gas industry, a concession generally means a government or a gove
 In computing, denormalization is the process of attempting to optimize the read performance of a database by adding redundant data or by grouping data. [More info.](https://en.wikipedia.org/wiki/Denormalizationv)   
 
 --
+<a name="front-end"></a>
+**Front-end**
+Front-end web development, also known as client-side development, is the practice of producing HTML, CSS and JavaScript for a website or web application so that a user can see and interact with them directly. [More info.](https://en.wikipedia.org/wiki/Front-end_web_development)
+
 <a name="ippr"></a>
 **Institute for Public Policy Research (Namibia)**
 
