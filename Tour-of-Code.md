@@ -36,7 +36,7 @@ Contains the [css](https://github.com/namibmap/IPPR/tree/develop/public/css), [f
 
 <img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/Views.png?raw=true" width="900">
 
-Contains the [pages](https://github.com/namibmap/IPPR/tree/develop/views/pages) and [partials](https://github.com/namibmap/IPPR/tree/develop/views/partials) folders, which contain all of the [front-end](https://github.com/namibmap/IPPR/wiki/Glossary/#front-end) files (in html and javascript) for displaying data on the webpages.
+Contains the [pages](https://github.com/namibmap/IPPR/tree/develop/views/pages) and [partials](https://github.com/namibmap/IPPR/tree/develop/views/partials) folders, which contain all of the [front-end](https://github.com/namibmap/IPPR/wiki/Glossary/#front-end) files (in [html](https://github.com/namibmap/IPPR/wiki/Glossary/#html) and [javascript](https://github.com/namibmap/IPPR/wiki/Glossary/#javascript)) for displaying data on the webpages.
 
 * [pages](https://github.com/namibmap/IPPR/tree/develop/views/pages): contains the main page (home page)
 * [partials](https://github.com/namibmap/IPPR/tree/develop/views/partials): contains the rest of the pages
@@ -47,7 +47,7 @@ Contains the files used in the wiki, including a folder for images.
 
 ###[.gitignore](https://github.com/namibmap/IPPR/blob/develop/.gitignore)
 
-Specifies intentionally untracked files that Git should ignore.
+Specifies intentionally untracked files that [Git](https://github.com/namibmap/IPPR/wiki/Glossary/#git) should ignore.
 
 ###[README.md](https://github.com/namibmap/IPPR/blob/develop/README.md)
 
@@ -63,5 +63,5 @@ Contains descriptions for the [JSON](https://github.com/namibmap/IPPR/wiki/Gloss
 
 ###[server.js](https://github.com/namibmap/IPPR/blob/develop/server.js)
 
-Initializes the webserver (based on the node.js framework). The main configuration here is the port numbers which can be changed.
+Initializes the [webserver](https://github.com/namibmap/IPPR/wiki/Glossary/#webserver) (based on the [node.js](https://github.com/namibmap/IPPR/wiki/Glossary/#node.js) framework). The main configuration here is the port numbers which can be changed.
 
