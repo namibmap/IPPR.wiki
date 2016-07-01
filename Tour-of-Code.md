@@ -16,7 +16,7 @@ This branch contains all the code for the website. Within the develop branch the
 ###[data](https://github.com/namibmap/IPPR/tree/develop/data)
 
 Contains data on concessions that was gathered from 
-http://portals.flexicadastre.com/Namibia/. This is only part of the data on the website and is linked with the company data stored in the CartoDB database. 
+http://portals.flexicadastre.com/Namibia/. This is only part of the data on the website and is linked with the company data stored in the [CartoDB](https://github.com/namibmap/IPPR/wiki/Glossary/#cartodb) database. 
 
 ###[mockups](https://github.com/namibmap/IPPR/tree/develop/mockups)
 
@@ -30,7 +30,7 @@ Contains the [css](https://github.com/namibmap/IPPR/tree/develop/public/css), [f
 
 * [css:](https://github.com/namibmap/IPPR/tree/develop/public/css) contains the styling files for the frontend   
 * [fonts:](https://github.com/namibmap/IPPR/tree/develop/public/fonts) contains icons and fonts for the frontend  
-* [js:](https://github.com/namibmap/IPPR/tree/develop/public/js) contains helper files that process data on the frontend. display-concessions-map.js is used to process the JSON file into a visual map using the CartoDB API.
+* [js:](https://github.com/namibmap/IPPR/tree/develop/public/js) contains helper files that process data on the frontend. display-concessions-map.js is used to process the JSON file into a visual map using the [CartoDB](https://github.com/namibmap/IPPR/wiki/Glossary/#cartodb) API.
 
 ###[views](https://github.com/namibmap/IPPR/tree/develop/views)
 
@@ -55,7 +55,7 @@ Contains information about the current state of the code and how to contribute.
 
 ###[data-service.js](https://github.com/namibmap/IPPR/blob/develop/data-service.js)
 
-Pulls all the data from the CartoDB backend and writes it to a JSON file, which is then used to feed the website company data, license data, and the geo referenced data so that it can create the maps. It creates a file called GeoData.json. 
+Pulls all the data from the [CartoDB](https://github.com/namibmap/IPPR/wiki/Glossary/#cartodb) backend and writes it to a JSON file, which is then used to feed the website company data, license data, and the geo referenced data so that it can create the maps. It creates a file called GeoData.json. 
 
 ###[package.json](https://github.com/namibmap/IPPR/blob/develop/package.json)
 
