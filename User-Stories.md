@@ -1,5 +1,3 @@
-
-
 #Researcher
 
 ##Narrative
@@ -22,6 +20,8 @@ Or how we're going to do it. Or links to relevant issues (create a new one if ne
 As an Investigative Journalist I want to :
 * Trace the interest of [PEPs](https://github.com/namibmap/IPPR/wiki/Glossary#pep).
  * The idea is to trace the interests of politically exposed persons (PEPs). This will probably include members of the ruling party, their relatives, and friends.
+* View a snapshot of the ownership and holders of all licenses
+* Look at the directors and management structures of companies involved
 
 
 ##Acceptance criteria. 
