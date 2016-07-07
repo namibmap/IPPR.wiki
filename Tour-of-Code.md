@@ -6,12 +6,12 @@ Welcome to a tour of the code! Below is an explanation of the file structure of 
 <img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/Branches.png?raw=true" width="300">
 
 
-There are five branches currently but the only one that really matters is [develop](https://github.com/namibmap/IPPR/tree/develop). The code the website is currently based on lives here. This is where all the changes to the code are made in the current phase of development.
+There are five branches currently but the only one that really matters is [develop](https://github.com/namibmap/IPPR/tree/develop). The latest version of the platform code lives here. This is the main development branch where all the changes are being applied. 
 
 #[develop](https://github.com/namibmap/IPPR/tree/develop)
 <img src="https://github.com/namibmap/IPPR/blob/develop/wiki/images/updated%20develop.png?raw=true" width="900">
 
-This branch contains all the code for the website. Within the develop branch there are several files and folders:
+Within the develop branch there are several files and folders:
 
 ###[data](https://github.com/namibmap/IPPR/tree/develop/data)
 
