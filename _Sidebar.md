@@ -6,7 +6,6 @@
 * [Data Model](https://github.com/namibmap/IPPR/wiki/Data-Model)
 * [Tour of Code](https://github.com/namibmap/IPPR/wiki/Tour-of-Code)
 * [Example SQL](https://github.com/namibmap/IPPR/wiki/Example-SQL-Queries)
-* [Project Meetings](https://github.com/namibmap/IPPR/wiki/Project-Meetings)
 * [New Volunteers](https://github.com/namibmap/IPPR/wiki/New Volunteers)
 * [[Glossary]]  
 
